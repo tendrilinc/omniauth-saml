@@ -106,7 +106,7 @@ shared_examples_for 'a validating method' do |soft|
   context "when the SAML document is valid and the idp_cert is given" do
     let(:cert) do
       filename = File.expand_path(File.join('..', '..', 'support', "example_cert.pem"), __FILE__)
-      IO.read(filename)
+      File.read(filename)
     end
     let(:expected) { 'E6:87:89:FB:F2:5F:CD:B0:31:32:7E:05:44:84:53:B1:EC:4E:3F:FA' }
 
