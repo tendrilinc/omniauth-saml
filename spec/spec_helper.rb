@@ -13,10 +13,10 @@ end
 
 def load_xml(filename=:example_response)
   filename = File.expand_path(File.join('..', 'support', "#{filename.to_s}.xml"), __FILE__)
-  Base64.encode64(IO.read(filename))
+  Base64.encode64(File.read(filename))
 end
 
 def load_xml_64(filename=:example_response)
   filename = File.expand_path(File.join('..', 'support', "#{filename.to_s}_64.txt"), __FILE__)
-  IO.read(filename)
+  File.read(filename)
 end
